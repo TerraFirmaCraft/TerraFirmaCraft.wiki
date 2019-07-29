@@ -8,7 +8,7 @@ The Anvil has three methods for manipulating recipes:
 
 **removeRecipe**(String registryName)
 
-Adding a recipe must follow the following rules:
+Adding a recipe must respect the following rules:
 
 Input can't be stacked. Anvils only accept one item per slot.
 
