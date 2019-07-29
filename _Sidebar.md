@@ -2,4 +2,6 @@
 ### [CraftTweaker](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/CraftTweaker-scripts)
 [Anvil](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Anvil)
 <br/>[Barrel](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Barrel)
-
+<br/>[Clay Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
+<br/>[Fire Clay Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
+<br/>[Leather Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
