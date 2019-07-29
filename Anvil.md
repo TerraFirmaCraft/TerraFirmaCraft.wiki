@@ -7,7 +7,7 @@ The Anvil has three methods for manipulating recipes:
 
 <br/>Adding a recipe must respect the following rules:
 
-<br/>Input can't be stacked. Anvils only accept one item per slot.
+<br/>Input can't be stacked. Anvils only accept one item per slot. Also the input must be forgeable(please refer to ItemRegistry for registering forging capability to an item).
 <br/>The tier is: 0-Stone, 1-Copper, 2-Bronze, 3-Wrought Iron, 4-Steel, 5-Black Steel and 6-Red/Blue Steel.
 <br/>Forge rules must be a closed interval [1, 3]. Please use the following list to define the forge steps:
 * HIT_ANY
