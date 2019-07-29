@@ -1,6 +1,6 @@
 The Anvil has three methods for manipulating recipes:
 
-```java
+```zenscript
 // Adds a recipe with the given parameters
 Anvil.addRecipe(String registryName, IIngredient input, IItemStack output, int minTier, String... forgeRules);
 // Removes all recipes that have a given output
