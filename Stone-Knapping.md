@@ -17,11 +17,13 @@ The rock categories are:
 
 Examples of this script: 
 
-<pre>Gives a stone hoe in all rock categories.
-StoneKnapping.addRecipe("testrecipe", [&lt;minecraft:stone_hoe&gt;], ["all"], "     ", "XXXX ");</pre>
-<pre>Gives a stone hoe only in sedimentary category.
-StoneKnapping.addRecipe("testrecipe2", [&lt;minecraft:stone_hoe&gt;], ["sedimentary"], "     ", "XXXX ");</pre>
-<pre>Gives a stone hoe in sedimentary, and a pickaxe in metamorphic.
-StoneKnapping.addRecipe("testrecipe2", [&lt;minecraft:stone_hoe&gt;, &lt;minecraft:stone_pickaxe&gt;], ["sedimentary, metamorphic"], "     ", "XXXX ");</pre>
-<pre>Gives a stone hoe only in igneous_intrusive and metamorphic.
-StoneKnapping.addRecipe("testrecipe2", [&lt;minecraft:stone_hoe&gt;, &lt;minecraft:stone_hoe&gt;], ["igneous_intrusive, metamorphic"], "     ", "XXXX ");</pre>
+```zenscript
+// Gives a stone hoe in all rock categories.
+StoneKnapping.addRecipe("testrecipe", [<minecraft:stone_hoe>], ["all"], "     ", "XXXX ");
+// Gives a stone hoe only in sedimentary category.
+StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>], ["sedimentary"], "     ", "XXXX ");
+// Gives a stone hoe in sedimentary, and a pickaxe in metamorphic.
+StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>, <minecraft:stone_pickaxe>], ["sedimentary, metamorphic"], "     ", "XXXX ");
+// Gives a stone hoe only in igneous_intrusive and metamorphic.
+StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>, <minecraft:stone_hoe>], ["igneous_intrusive, metamorphic"], "     ", "XXXX ");
+```
