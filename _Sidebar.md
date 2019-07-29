@@ -7,3 +7,4 @@
 <br/>[Fire Clay Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
 <br/>[Leather Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
 <br/>[Stone Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Stone-Knapping)
+<br/>[Loom](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Loom)
