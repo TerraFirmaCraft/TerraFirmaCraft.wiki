@@ -8,3 +8,5 @@
 <br/>[Leather Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Knapping)
 <br/>[Stone Knapping](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Stone-Knapping)
 <br/>[Loom](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Loom)
+<br/>[Pit Kiln](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Pit-Kiln)
+<br/>[Quern](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Quern)
