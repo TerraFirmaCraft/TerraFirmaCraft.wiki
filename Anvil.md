@@ -1,21 +1,15 @@
 # Anvil
-
 The Anvil has three methods for manipulating recipes:
 
-**addRecipe**(String registryName, IIngredient input, IItemStack output, int minTier, String... forgeRules)
+<br/>**addRecipe**(String registryName, IIngredient input, IItemStack output, int minTier, String... forgeRules)
+<br/>**removeRecipe**(IItemStack output)
+<br/>**removeRecipe**(String registryName)
 
-**removeRecipe**(IItemStack output)
+<br/>Adding a recipe must respect the following rules:
 
-**removeRecipe**(String registryName)
-
-Adding a recipe must respect the following rules:
-
-Input can't be stacked. Anvils only accept one item per slot.
-
-The tier is: 0-Stone, 1-Copper, 2-Bronze, 3-Wrought Iron, 4-Steel, 5-Black Steel and 6-Red/Blue Steel.
-
-Forge rules must be a closed interval [1, 3]. Please use the following list to define the forge steps:
-
+<br/>Input can't be stacked. Anvils only accept one item per slot.
+<br/>The tier is: 0-Stone, 1-Copper, 2-Bronze, 3-Wrought Iron, 4-Steel, 5-Black Steel and 6-Red/Blue Steel.
+<br/>Forge rules must be a closed interval [1, 3]. Please use the following list to define the forge steps:
 * HIT_ANY
 * HIT_NOT_LAST
 * HIT_LAST
