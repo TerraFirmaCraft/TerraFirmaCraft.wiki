@@ -23,7 +23,7 @@ StoneKnapping.addRecipe("testrecipe", [<minecraft:stone_hoe>], ["all"], "     ",
 // Gives a stone hoe only in sedimentary category.
 StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>], ["sedimentary"], "     ", "XXXX ");
 // Gives a stone hoe in sedimentary, and a pickaxe in metamorphic.
-StoneKnapping.addRecipe("testrecipe3", [<minecraft:stone_hoe>, <minecraft:stone_pickaxe>], ["sedimentary, metamorphic"], "     ", "XXXX ");
+StoneKnapping.addRecipe("testrecipe3", [<minecraft:stone_hoe>, <minecraft:stone_pickaxe>], ["sedimentary", "metamorphic"], "     ", "XXXX ");
 // Gives a stone hoe only in igneous_intrusive and metamorphic.
-StoneKnapping.addRecipe("testrecipe4", [<minecraft:stone_hoe>, <minecraft:stone_hoe>], ["igneous_intrusive, metamorphic"], "     ", "XXXX ");
+StoneKnapping.addRecipe("testrecipe4", [<minecraft:stone_hoe>, <minecraft:stone_hoe>], ["igneous_intrusive", "metamorphic"], "     ", "XXXX ");
 ```
