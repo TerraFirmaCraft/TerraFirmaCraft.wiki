@@ -1,5 +1,6 @@
 ### [Home](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki)
 ### [CraftTweaker](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/CraftTweaker-scripts)
+### [Ore Gen Configuration](Ore-Gen-Configuration)
 [Anvil](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Anvil)
 <br/>[Welding](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Welding)
 <br/>[Barrel](https://github.com/TerraFirmaCraft/TerraFirmaCraft/wiki/Barrel)
