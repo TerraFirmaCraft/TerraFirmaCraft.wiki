@@ -17,4 +17,4 @@ Things to note:
  - Sizes [`TINY`, `VERY_SMALL`, `SMALL`, `NORMAL`, `LARGE`, `VERY_LARGE` , `HUGE`]
  - Weights [`LIGHT`, `MEDIUM`, `HEAVY`]
  - Heat capacity determines how fast an item cools down/heat up. Wrought Iron is 0.35.
- - Melt temperature is at which temperature the item is melt. Wrought Iron is 1535 `Brilliant White`. Bronze is 950 `Orange`
+ - Melt temperature is at which temperature the item is melt. Wrought Iron is 1535 `Brilliant White` while Bronze is 950 `Orange`. For a complete reference, check [Heating Temperatures](Heating-Temperatures)
