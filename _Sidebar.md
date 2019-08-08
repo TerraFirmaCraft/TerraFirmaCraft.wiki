@@ -13,5 +13,6 @@
  - [Pit Kiln](Pit-Kiln)
  - [Quern](Quern)
  - [ItemRegistry](ItemRegistry)
+ - [Heating Temperatures](Heating-Temperatures)
 
 #### [Ore Gen Configuration](Ore-Gen-Configuration)
