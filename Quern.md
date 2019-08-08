@@ -1,6 +1,3 @@
-# Quern
-Quern recipe manager has three methods for recipe manipulation:
-
 ```zenscript
 // Adds a recipe with the given parameters
 Quern.addRecipe(String registryName, IIngredient input, IItemStack output)
