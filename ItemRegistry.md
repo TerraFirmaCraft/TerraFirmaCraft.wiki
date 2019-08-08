@@ -11,8 +11,6 @@ ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, 
 ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float piercingModifier, float slashingModifier);
 // Register item as a fuel for fire pit or forge
 ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, boolean forgeFuel)
-// Register a recipe for what output the item gives if melt (eg: what cooked item wields from cooking raw food).
-ItemRegistry.registerHeatRecipe(IItemStack input, IItemStack output);
 ```
 
 Things to note:
