@@ -6,6 +6,6 @@ Heating.removeRecipe(IItemStack output)
 // Removes a single recipe by registry name
 Heating.removeRecipe(String registryName)
 ```
-
-`transformTemp` is at which temperature the recipe completely transform the input into the output stack.
-`maxTemp` is at which temperature the input is destroyed.
+Important things to note:
+- `transformTemp` is at which temperature the recipe completely transform the input into the output stack.
+- `maxTemp` is at which temperature the input is destroyed.
