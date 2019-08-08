@@ -8,6 +8,7 @@
  - [Fire Clay Knapping](Knapping)
  - [Leather Knapping](Knapping)
  - [Stone Knapping](Stone-Knapping)
+ - [Heating](Heating)
  - [Loom](Loom)
  - [Pit Kiln](Pit-Kiln)
  - [Quern](Quern)
