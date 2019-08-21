@@ -14,5 +14,6 @@
  - [Quern](Quern)
  - [ItemRegistry](ItemRegistry)
  - [Heating Temperatures](Heating-Temperatures)
+ - [Metals](Metals)
 
 #### [Ore Gen Configuration](Ore-Gen-Configuration)
