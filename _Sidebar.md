@@ -1,6 +1,7 @@
 ### [Home](./)
 
 #### [CraftTweaker](CraftTweaker-scripts)
+ - [Alloy](Alloy)
  - [Anvil](Anvil)
  - [Welding](Welding)
  - [Barrel](Barrel)
