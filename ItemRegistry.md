@@ -5,6 +5,9 @@ ItemRegistry adds TFC capabilities to items outside TFC's realm.
 ItemRegistry.registerItemSize(IIngredient input, String size, String weight);
 // Register item heat capability and if this item is forgeable (eg: can be used in anvil).
 ItemRegistry.registerItemHeat(IIngredient input, float heatCapacity, float meltTemp, boolean forgeable);
+// Register item as a metal item. Note that this automatically adds heating and forging capability. 
+// If canMelt is false this item won't bear the output directly (like iron ore needs bloomery/blast furnace)
+ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, boolean canMelt);
 // Register item food stats
 ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, float water, float decay);
 // Register armor stats
@@ -13,8 +16,11 @@ ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float pier
 ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, boolean forgeFuel)
 ```
 
+Please refer to [Metals](Metals) for a complete reference on TFC Metals.
+
 Things to note:
  - Sizes [`TINY`, `VERY_SMALL`, `SMALL`, `NORMAL`, `LARGE`, `VERY_LARGE` , `HUGE`]
  - Weights [`LIGHT`, `MEDIUM`, `HEAVY`]
  - Heat capacity determines how fast an item cools down/heat up. Wrought Iron is 0.35.
  - Melt temperature is at which temperature the item is melt. Wrought Iron is 1535 `Brilliant White` while Bronze is 950 `Orange`. For a complete reference, check [Heating Temperatures](Heating-Temperatures)
+ - Registered metal ingot items aren't automatically registered as a valid input for tools (eg: Steel ingot from other mods registered by `registerMetalItem` method won't be automatically workable to TFC steel pickaxe head)
