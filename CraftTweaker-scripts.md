@@ -1,5 +1,6 @@
 For changing recipes, item size/heat/forging capabilities, TerraFirmaCraft adds hooks for CraftTweaker scripts. To do that, you first need to import a recipe manager using `mods.terrafirmacraft.[RecipeType]`. The list of recipe managers currently in TFC is:
 
+* `Alloy` - For adding and removing alloy recipes.
 * `Anvil` - For adding anvil working recipes, requiring working temperature and rules.
 * `Welding` - For adding recipes to weld two items into one
 * `Barrel` - For adding many types of transformations, both fluid and items to barrels.
@@ -12,4 +13,4 @@ For changing recipes, item size/heat/forging capabilities, TerraFirmaCraft adds 
 * `StoneKnapping` - Adds knapping recipes using stones. Can respect the rock category (igneous, metamorphic, etc.)
 
 Along with the item registry for Heating, Forging and Size capabilities: 
-* ItemRegistry
+* `ItemRegistry`
