@@ -4,16 +4,16 @@ ItemRegistry adds TFC capabilities to items outside TFC's realm.
 // Register item size and weight. This changes how much a stack can hold.
 ItemRegistry.registerItemSize(IIngredient input, String size, String weight);
 // Register item heat capability and if this item is forgeable (eg: can be used in anvil).
-ItemRegistry.registerItemHeat(IIngredient input, float heatCapacity, float meltTemp, boolean forgeable);
+ItemRegistry.registerItemHeat(IIngredient input, float heatCapacity, float meltTemp, bool forgeable);
 // Register item as a metal item. Note that this automatically adds heating and forging capability. 
 // If canMelt is false this item won't bear the output directly (like iron ore needs bloomery/blast furnace)
-ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, boolean canMelt);
+ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, bool canMelt);
 // Register item food stats
 ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, float water, float decay);
 // Register armor stats
 ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float piercingModifier, float slashingModifier);
 // Register item as a fuel for fire pit or forge
-ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, boolean forgeFuel)
+ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, bool forgeFuel)
 ```
 
 Please refer to [Metals](Metals) for a complete reference on TFC Metals.
