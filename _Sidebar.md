@@ -18,3 +18,5 @@
  - [Metals](Metals)
 
 #### [Ore Gen Configuration](Ore-Gen-Configuration)
+
+#### [Addons](Addons)
