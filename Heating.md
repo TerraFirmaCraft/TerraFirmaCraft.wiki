@@ -1,3 +1,9 @@
+This is the central place to add any heat transformation recipes. This includes
+ - food turning into cooked variants at some temperature
+ - food "burning" and disappearing when heated to high
+ - firing pottery in a pit kiln
+ - any other heat related transformation. It will be applied by any device that supports it.
+
 ```zenscript
 // Adds a recipe with the given parameters
 Heating.addRecipe(String registryName, IItemStack input, IItemStack output, float transformTemp, float maxTemp)
