@@ -11,7 +11,6 @@
  - [Stone Knapping](Stone-Knapping)
  - [Heating](Heating)
  - [Loom](Loom)
- - [Pit Kiln](Pit-Kiln)
  - [Quern](Quern)
  - [ItemRegistry](ItemRegistry)
  - [Heating Temperatures](Heating-Temperatures)
