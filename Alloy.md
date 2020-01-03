@@ -15,6 +15,6 @@ Please refer to [Metals](Metals) for a complete reference on TFC Metals.
 
 Example script:
 ```zenscript
-Alloy.addAlloy("bronze").addMetal("copper", 0.88, 0.92).addMetal("tin", 0.08, 0.12).build();
-Alloy.addAlloy("bismuth_bronze").addMetal("copper", 0.5, 0.65).addMetal("bismuth", 0.1, 0.2).addMetal("zinc", 0.2, 0.3).build();
+Alloy.addAlloy("BRONZE").addMetal("COPPER", 0.88, 0.92).addMetal("TIN", 0.08, 0.12).build();
+Alloy.addAlloy("BISMUTH_BRONZE").addMetal("COPPER", 0.5, 0.65).addMetal("BISMUTH", 0.1, 0.2).addMetal("zinc", 0.2, 0.3).build();
 ```
