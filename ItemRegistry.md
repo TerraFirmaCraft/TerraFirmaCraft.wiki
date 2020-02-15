@@ -13,7 +13,7 @@ ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, 
 // Register armor stats
 ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float piercingModifier, float slashingModifier);
 // Register item as a fuel for fire pit or forge
-ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, bool forgeFuel)
+ItemRegistry.registerFuel(IItemStack itemStack, int burnTicks, float temperature, bool forgeFuel, bool bloomeryFuel)
 ```
 
 Please refer to [Metals](Metals) for a complete reference on TFC Metals.
