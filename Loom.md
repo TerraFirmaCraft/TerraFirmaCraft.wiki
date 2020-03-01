@@ -10,4 +10,4 @@ Loom.removeRecipe(IItemStack output)
 Loom.removeRecipe(String registryName)
 ```
 
-Loom texture is a path(ResourceLocation) to a png texture file. The number of items in input determines the number of steps you take to finish the looming process.
+Loom texture is a path(`ResourceLocation`) to a png texture file (ie: `minecraft:textures/blocks/wool_colored_white.png`). The number of items in input determines the number of steps you take to finish the looming process.
