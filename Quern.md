@@ -1,4 +1,6 @@
 ```zenscript
+// Imports Quern methods into your script
+import mods.terrafirmacraft.Quern;
 // Adds a recipe with the given parameters
 Quern.addRecipe(String registryName, IIngredient input, IItemStack output)
 // Removes all recipes that have a given output
