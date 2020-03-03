@@ -1,6 +1,8 @@
 The Anvil has three methods for manipulating recipes:
 
 ```zenscript
+// Import anvil methods into your script
+import mods.terrafirmacraft.Anvil;
 // Adds a recipe with the given parameters
 Anvil.addRecipe(String registryName, IIngredient input, IItemStack output, int minTier, String skillType, String... forgeRules);
 // Removes all recipes that have a given output
