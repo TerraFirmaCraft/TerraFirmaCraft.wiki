@@ -1,6 +1,8 @@
 ItemRegistry adds TFC capabilities to items outside TFC's realm.
 
 ```zenscript
+// Imports ItemRegistry methods into your script
+import mods.terrafirmacraft.ItemRegistry;
 // Register item size and weight. This changes how much a stack can hold.
 ItemRegistry.registerItemSize(IIngredient input, String size, String weight);
 // Register item heat capability and if this item is forgeable (eg: can be used in anvil).
