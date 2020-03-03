@@ -1,14 +1,18 @@
 For manipulating Alloy recipes a recipe builder is provided:
 ```zenscript
+// Import Alloy methods into your script
+import mods.terrafirmacraft.Alloy;
+import mods.terrafirmacraft.AlloyRecipeBuilder;
+
 //Gets the recipe builder for the specified metal
-Alloy.addAlloy(String metal);
+AlloyRecipeBuilder builder = Alloy.addAlloy(String metal);
 //Removes the alloy recipe from registry
 Alloy.removeAlloy(String metal);
 
 //Adds metal content to this alloying recipe
-AlloyRecipeBuilder.addMetal(String input, double min, double max);
+builder.addMetal(String input, double min, double max);
 //Finish the recipe, build and register it.
-AlloyRecipeBuilder.build();
+builder.build();
 ```
 
 Please refer to [Metals](Metals) for a complete reference on TFC Metals.
