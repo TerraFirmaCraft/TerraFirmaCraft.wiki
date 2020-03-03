@@ -2,6 +2,9 @@
 Stone Knapping recipe manager works a bit different than the other knappers. It has three methods for recipe manipulation:
 
 ```zenscript
+// Import the StoneKnapping methods into your script
+import mods.terrafirmacraft.StoneKnapping;
+// Methods
 StoneKnapping.addRecipe(String registryName, IItemStack[] output, String[] rocks, String... pattern)
 StoneKnapping.removeRecipe(IItemStack output)
 StoneKnapping.removeRecipe(String registryName)
