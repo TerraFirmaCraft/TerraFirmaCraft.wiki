@@ -5,6 +5,8 @@ This is the central place to add any heat transformation recipes. This includes
  - any other heat related transformation. It will be applied by any device that supports it.
 
 ```zenscript
+// Imports Heating methods into your script
+import mods.terrafirmacraft.Heating;
 // Adds a recipe with the given parameters
 Heating.addRecipe(String registryName, IItemStack input, IItemStack output, float transformTemp, float maxTemp)
 // Removes all recipes that have a given output
