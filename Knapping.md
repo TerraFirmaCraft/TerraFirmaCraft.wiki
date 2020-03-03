@@ -1,6 +1,8 @@
 # Knapping
 Clay, Fire Clay and Leather Knapping recipe managers all works the same. Each one has three methods for manipulating recipes:
 ```zenscript
+// Import the [Knapping] methods into your script
+import mods.terrafirmacraft.[Knapping];
 // Adds a recipe with the given parameters
 [Knapping].addRecipe(String registryName, IItemStack output, String... pattern)
 // Removes all recipes that have a given output
