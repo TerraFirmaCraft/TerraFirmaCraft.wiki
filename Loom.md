@@ -2,6 +2,8 @@
 Loom recipe manager has three methods for recipe manipulation:
 
 ```zenscript
+// Import Loom methods into your script
+import mods.terrafirmacraft.Loom;
 // Adds a recipe with the given parameters
 Loom.addRecipe(String registryName, IIngredient input, IItemStack output, int steps, String loomTexture)
 // Removes all recipes that have a given output
