@@ -5,6 +5,7 @@
  - [Anvil](Anvil)
  - [Welding](Welding)
  - [Barrel](Barrel)
+ - [Chisel](Chisel)
  - [Clay Knapping](Knapping)
  - [Fire Clay Knapping](Knapping)
  - [Leather Knapping](Knapping)
