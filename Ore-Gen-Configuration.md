@@ -35,7 +35,7 @@ In addition to the above, the vein must specify either and ore, or a block to sp
 
  - To specify an ore, a `ore` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC. Take a look at the default TFC ore generation for ore names, although when in doubt, the ore is always `lower_snake_case`, and prefixed with the mod that added it (e.g. `tfc:native_copper`).
 
- - To specify an external block requires a `block` field and an optional `meta` (metadata) field. The `block` must be a string, specifying an exact block name (e.g. `minecraft:iron_ore`). If necessary, the `meta` field may be an integer in the closed interval `[0, 15]`, which will be used to get the correct block state based on the block and metadata. (If not provided, it defaults to `0`.
+ - To specify an external block requires a `block` field and an optional `meta` (metadata) field. The `block` must be a string, specifying an exact block name (e.g. `minecraft:iron_ore`). If necessary, the `meta` field may be an integer in the closed interval `[0, 15]`, which will be used to get the correct block state based on the block and metadata. (If not provided, it defaults to `0`).
 
 #### Rock Categories
 
