@@ -37,6 +37,8 @@ In addition to the above, the vein must specify either and ore, or a block to sp
 
  - To specify an external block requires a `block` field and an optional `meta` (metadata) field. The `block` must be a string, specifying an exact block name (e.g. `minecraft:iron_ore`). If necessary, the `meta` field may be an integer in the closed interval `[0, 15]`, which will be used to get the correct block state based on the block and metadata. (If not provided, it defaults to `0`).
 
+Additionaly, to specify a the loose rock (indicator item, found with sticks and rocks above ground), a `loose` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC, or, the item/block registry name (e.g. `minecraft:egg`). If you need to specify a metadata, add an integer field called `looseMeta` (yes, `M` is upper case) with the value you want (e.g `"looseMeta": 30`)
+
 #### Rock Categories
 
 Valid rock categories are `tfc:sedimentary`, `tfc:metamorphic`, `tfc:igneous_intrusive`, or `tfc:igneous_extrusive`, or any categories added by other mods (although this is highly unlikely and discouraged). They must be prefixed by the mod ID of the mod that added them. For examples, see the [default ore generation file](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.12.x/src/main/resources/assets/tfc/config/ore_spawn_data.json).
