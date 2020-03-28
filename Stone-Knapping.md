@@ -40,7 +40,7 @@ Examples of this script:
 ```zenscript
 // Gives a stone hoe in all rocks.
 StoneKnapping.addRecipe("testrecipe", [<minecraft:stone_hoe>], ["all"], "     ", "XXXX ");
-// Gives a stone hoe only in shall, claystone, rocksalt, limestone.
+// Gives a stone hoe only in shale, claystone, rocksalt, limestone.
 StoneKnapping.addRecipe("testrecipe2", [<minecraft:stone_hoe>], ["shale", "claystone", "rocksalt", "limestone"], "     ", "XXXX ");
 // Gives a stone hoe in claystone, and a pickaxe in limestone.
 StoneKnapping.addRecipe("testrecipe3", [<minecraft:stone_hoe>, <minecraft:stone_pickaxe>], ["claystone", "limestone"], "     ", "XXXX ");
