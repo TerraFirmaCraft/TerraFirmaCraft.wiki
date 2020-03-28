@@ -22,7 +22,7 @@ Please refer to [Metals](Metals) for a complete reference on TFC Metals.
 
 Things to note:
  - Sizes [`TINY`, `VERY_SMALL`, `SMALL`, `NORMAL`, `LARGE`, `VERY_LARGE` , `HUGE`]
- - Weights [`LIGHT`, `MEDIUM`, `HEAVY`]
+ - Weights [`VERY_LIGHT`, `LIGHT`, `MEDIUM`, `HEAVY`, `VERY_HEAVY`]
  - Heat capacity determines how fast an item cools down/heat up. Wrought Iron is 0.35.
  - Melt temperature is at which temperature the item is melt. Wrought Iron is 1535 `Brilliant White` while Bronze is 950 `Orange`. For a complete reference, check [Heating Temperatures](Heating-Temperatures)
  - Registered metal ingot items aren't automatically registered as a valid input for tools (eg: Steel ingot from other mods registered by `registerMetalItem` method won't be automatically workable to TFC steel pickaxe head)
