@@ -19,7 +19,7 @@ Each file may contain any number of veins. The structure must be as follows:
 
 Each vein is named based on the absolute file path, joined to the vein name (in each JSON entry). These vein names must be unique. These are used for instance, in the `/findveins` command.
 
-#### Vein Paramaters
+#### Vein Parameters
 
 Each vein object has a series of parameters that must be supplied:
  - `minimum_height`: This is the minimum Y level the vein is allowed to spawn ores at. Veins on the edge will be cut off below this level.
