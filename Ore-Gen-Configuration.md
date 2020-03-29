@@ -31,7 +31,7 @@ Each vein object has a series of parameters that must be supplied:
  - `shape`: This is the shape of the vein. It must be a string. Currently (this will be the case until at least 1.15+), valid shapes are `sphere`, or `cluster`. Cluster is a collection of spheres around a central spawn location. 
  - `base_rocks`: This is the list of rocks that the vein is allowed to spawn in. This may be rock names (e.g. `granite`), or [Rock Categories](#rock-categories) (e.g. `metamorphic`). A rock category indicates the vein can spawn in all rocks of that category.
 
-In addition to the above, the vein must specify either and ore, or a block to spawn. An ore is used for TFC / TFC Addon ores, and will automatically use the ore of the stone that it spawns in. A block will spawn the same block regardless of stone type. That is, one of the following is required:
+In addition to the above, the vein must specify either an ore, or a block to spawn. An ore is used for TFC / TFC Addon ores, and will automatically use the ore of the stone that it spawns in. A block will spawn the same block regardless of stone type. That is, one of the following is required:
 
  - To specify an ore, a `ore` field must be given. This must be a string, where the value is the name of the ore, as it is registered with TFC. Take a look at the default TFC ore generation for ore names, although when in doubt, the ore is always `lower_snake_case`, and prefixed with the mod that added it (e.g. `tfc:native_copper`).
 
