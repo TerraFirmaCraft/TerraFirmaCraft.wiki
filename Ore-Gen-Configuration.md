@@ -30,6 +30,7 @@ Each vein object has a series of parameters that must be supplied:
  - `height`: This is the height of the vein, approximately, in blocks.
  - `shape`: This is the shape of the vein. It must be a string. Currently (this will be the case until at least 1.15+), valid shapes are `sphere`, or `cluster`. Cluster is a collection of spheres around a central spawn location. 
  - `base_rocks`: This is the list of rocks that the vein is allowed to spawn in. This may be rock names (e.g. `granite`), or [Rock Categories](#rock-categories) (e.g. `metamorphic`). A rock category indicates the vein can spawn in all rocks of that category.
+ - `loose`: The loose rock / ore item to spawn above the vein (surface samples). This can be an ore (in which case it will use the respective small ore item, or a direct item name.
 
 In addition to the above, the vein must specify either an ore, or a block to spawn. An ore is used for TFC / TFC Addon ores, and will automatically use the ore of the stone that it spawns in. A block will spawn the same block regardless of stone type. That is, one of the following is required:
 
