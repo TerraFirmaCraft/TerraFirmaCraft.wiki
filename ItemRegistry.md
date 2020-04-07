@@ -11,7 +11,7 @@ ItemRegistry.registerItemHeat(IIngredient input, float heatCapacity, float meltT
 // If canMelt is false this item won't bear the output directly (like iron ore needs bloomery/blast furnace)
 ItemRegistry.registerItemMetal(IIngredient input, String metal, int units, bool canMelt);
 // Register item food stats (Does not work on TFC Foods), This takes priority over existing values. Setting Decay to 0 stops decay from happening.
-ItemRegistry.registerFood(IIngredient input, float[] nutrients, float calories, float water, float decay);
+ItemRegistry.registerFood(IIngredient input, int hunger, float water, float saturation, float decay, float grain, float veg, float fruit, float meat, float dairy);
 // Register armor stats
 ItemRegistry.registerArmor(IIngredient input, float crushingModifier, float piercingModifier, float slashingModifier);
 // Register item as a fuel for fire pit or forge
