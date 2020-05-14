@@ -6,7 +6,7 @@ For changing recipes, item size/heat/forging capabilities, TerraFirmaCraft adds 
 * `Barrel` - For adding many types of transformations, both fluid and items to barrels.
 * `Chisel` - For adding chisel smoothing transformations from block -> block.
 * `Loom` - For adding recipes to the loom. Slightly more involved as it requires additional textures or assets for the rendering.
-* `PitKiln` - Adds pit kiln transformation recipes. Also used in the forge and fire pit for transformations at `Brilliant White` heat
+* `Heating` - Anything that can transform at a given heat. Includes pit kiln, forge, fire pit, grill, etc.
 * `Quern` - Adds grinding recipes to the quern
 * `ClayKnapping` - Adds knapping recipes using clay
 * `FireClayKnapping` - Adds knapping recipes using fire clay
