@@ -1,3 +1,3 @@
-Welcome to the TerraFirmaCraft wiki!
+### [Documentation Site](https://terrafirmacraft.github.io/Documentation/)
 
-[中文版](https://github.com/HeartyYF/TerraFirmaCraft-Wiki-CN/wiki)
+The wiki that used to be here has moved to a dedicated documentation site. All information has been ported over. This will no longer be maintained, or editable.
