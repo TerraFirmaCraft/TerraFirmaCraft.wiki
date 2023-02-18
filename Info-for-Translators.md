@@ -20,7 +20,7 @@ In order to submit your changes, you have a couple options. One, is to contact [
 
 If you wish to test your translation of the Field Guide, you will need to generate the field guide data, which will require setting up, at least part of, the mod development environment. The instructions here are copied from [`/resources/generate_book.py`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/resources/generate_book.py):
 
-First, you will need to have a Python environment with the required dependencies installed (see [`/resources/requirements.txt`]()).
+First, you will need to have a Python environment with the required dependencies installed (see [`/resources/requirements.txt`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/resources/requirements.txt)).
 
 Then, in order to use, all you need to do is run
 
