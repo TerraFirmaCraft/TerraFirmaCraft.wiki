@@ -224,7 +224,7 @@ For all things, the [Field Guide](https://terrafirmacraft.github.io/Field-Guide/
 **Trees**
 - Trees drop leaves/sticks on the ground in the fall and when broken.
 - Some trees change fall colors in the fall.
-- Trees with more leaves drop fewer saplings
+- Trees with more leaves drop fewer saplings per leaf but roughly the same per tree
 
 **Gems**
 - Gem grades have been removed
