@@ -1,4 +1,4 @@
-The following is a non-exhaustive, semi-unofficial list of important differences between the 1.12 and 1.18+ version of TFC.
+The following is a non-exhaustive, unofficial list of important differences between the 1.12 and 1.18+ version of TFC.
 
 For all things, the [Field Guide](https://terrafirmacraft.github.io/Field-Guide/en_us/) should be consulted first, as that is what we actually maintain and update. This is more provided as a list for curious users, maintained by the community.
 
