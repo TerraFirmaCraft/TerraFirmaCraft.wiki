@@ -7,8 +7,8 @@ If you wish to translate TerraFirmaCraft into your language, there are multiple 
 
 In both cases, the translation is done by creating/editing files which map keys to newly translated values. For example, if your language code was `ab_cd`, you would copy `en_us.json`, and rename it to `ab_cd.json`, and edit your newly created file. The three files in question are:
 
-- [The Mod Language File](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/src/main/resources/assets/tfc/lang/en_us.json) - This translates the mod itself.
-- [The Field Guide Language File](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/resources/lang/en_us.json) - This translates the in-game and online field guide.
+- [The Mod Language File](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.20.x/src/main/resources/assets/tfc/lang/en_us.json) - This translates the mod itself.
+- [The Field Guide Language File](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.20.x/resources/lang/en_us.json) - This translates the in-game and online field guide.
 - [Extra Field Guide Language File](https://github.com/TerraFirmaCraft/Field-Guide/blob/main/assets/lang/en_us.json) - This translates a few unique bits of text that are only present on the online version of the Field Guide.
 
 In order to submit your changes, you have a couple options. One, is to contact [@AlcatrazEscapee](https://github.com/alcatrazEscapee/) (Hello!), via the TerraFirmaCraft discord, with your newly added files. The other is to submit a [Pull Request](https://github.com/TerraFirmaCraft/TerraFirmaCraft/pulls) to this repository, and/or the [Field Guide](https://github.com/TerraFirmaCraft/Field-Guide/pulls) repository. This is a way to submit your changes to our source code.
@@ -18,9 +18,9 @@ In order to submit your changes, you have a couple options. One, is to contact [
 
 ### Testing the Field Guide
 
-If you wish to test your translation of the Field Guide, you will need to generate the field guide data, which will require setting up, at least part of, the mod development environment. The instructions here are copied from [`/resources/generate_book.py`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/resources/generate_book.py):
+If you wish to test your translation of the Field Guide, you will need to generate the field guide data, which will require setting up, at least part of, the mod development environment. The instructions here are copied from [`/resources/generate_book.py`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.20.x/resources/generate_book.py):
 
-First, you will need to have a Python environment with the required dependencies installed (see [`/resources/requirements.txt`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.18.x/resources/requirements.txt)).
+First, you will need to have a Python environment with the required dependencies installed (see [`/resources/requirements.txt`](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.20.x/resources/requirements.txt)).
 
 Then, in order to use, all you need to do is run
 
