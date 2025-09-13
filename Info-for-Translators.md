@@ -11,7 +11,7 @@ In both cases, the translation is done by creating/editing files which map keys 
 - [The Field Guide Language File](https://github.com/TerraFirmaCraft/TerraFirmaCraft/blob/1.20.x/resources/lang/en_us.json) - This translates the in-game and online field guide.
 - [Extra Field Guide Language File](https://github.com/TerraFirmaCraft/Field-Guide/blob/main/assets/lang/en_us.json) - This translates a few unique bits of text that are only present on the online version of the Field Guide.
 
-In order to submit your changes, you have a couple options. One, is to contact [@AlcatrazEscapee](https://github.com/alcatrazEscapee/) (Hello!), via the TerraFirmaCraft discord, with your newly added files. The other is to submit a [Pull Request](https://github.com/TerraFirmaCraft/TerraFirmaCraft/pulls) to this repository, and/or the [Field Guide](https://github.com/TerraFirmaCraft/Field-Guide/pulls) repository. This is a way to submit your changes to our source code.
+In order to submit your changes, you have a couple options. One, is to contact [@EERussianguy](https://github.com/alcatrazEscapee/) (Hello!), via the TerraFirmaCraft discord, with your newly added files. The other is to submit a [Pull Request](https://github.com/TerraFirmaCraft/TerraFirmaCraft/pulls) to this repository, and/or the [Field Guide](https://github.com/TerraFirmaCraft/Field-Guide/pulls) repository. This is a way to submit your changes to our source code.
 
 
 ---
